@@ -80,6 +80,20 @@ export default function CaptureCardComponent({ card, onUpdate }: Props) {
         </span>
       </div>
 
+      {/* Confidence note */}
+      <p style={{
+        fontSize: 12,
+        color: 'rgba(26, 25, 23, 0.45)',
+        marginBottom: 12,
+        lineHeight: 1.5,
+      }}>
+        {card.confidence === 'High'
+          ? 'High — draft the system prompt addition now.'
+          : card.confidence === 'Medium'
+          ? 'Medium — review at next session.'
+          : 'Low — flag for discussion before it touches the prompt.'}
+      </p>
+
       {/* Core insight */}
       <div style={{ marginBottom: 12 }}>
         <p style={{ fontSize: 14, fontWeight: 500, marginBottom: 4, color: 'rgba(26,25,23,0.7)' }}>

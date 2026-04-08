@@ -32,6 +32,8 @@ Confidence guide:
 - Medium: Relevant topic area but may need interpretation to apply
 - Low: Tangentially related or thin on substance
 
+The confidence flag governs how quickly a captured entry moves to Rose's system prompt. High: draft the system prompt addition now. Medium: review at next session. Low: flag for discussion before it touches the prompt. The rubric gets it in the door. The confidence flag decides when it goes live.
+
 IMPORTANT: Return ONLY valid JSON — an array of objects. No markdown, no explanation, no code fences. Just the raw JSON array.
 If you cannot find any suitable articles, return an empty array: []`
 }
